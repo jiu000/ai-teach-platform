@@ -1,0 +1,46 @@
+# === IDE ===
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+
+# === Java / Maven ===
+target/
+*.jar
+*.war
+*.class
+.mvn/wrapper/maven-wrapper.jar
+
+# === Node.js ===
+node_modules/
+dist/
+dist-ssr/
+
+# === 日志和临时文件 ===
+logs/
+*.log
+tmp/
+nul
+hs_err_pid*.log
+replay_pid*.log
+
+# === 环境和敏感配置 ===
+.env
+.env.local
+.env.*.local
+backend/teach/src/main/resources/application-dev.yml
+backend/teach/src/main/resources/application-prod.yml
+backend/teach/src/main/resources/redisson-config.yml
+
+# === 操作系统 ===
+.DS_Store
+Thumbs.db
+
+# === 其他 ===
+*.local
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?

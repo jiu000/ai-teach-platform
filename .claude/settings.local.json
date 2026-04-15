@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(python:*)",
+      "Bash(find:*)",
+      "WebFetch(domain:www.bilibili.com)",
+      "Bash(pip install:*)",
+      "Bash(where:*)",
+      "Bash(taskkill:*)",
+      "Bash(dir:*)",
+      "Bash(findstr /v node_modules)",
+      "Bash(npm install katex marked-katex-extension)"
+    ]
+  }
+}

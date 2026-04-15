@@ -1,0 +1,33 @@
+# Netscape HTTP Cookie File
+# https://curl.haxx.se/rfc/cookie_spec.html
+# This is a generated file! Do not edit.
+
+.bilibili.com	TRUE	/	FALSE	1786890620	buvid3	90A54DB6-4622-5C8D-8986-E88199D17A3B19132infoc
+.bilibili.com	TRUE	/	FALSE	1786890620	b_nut	1755354619
+.bilibili.com	TRUE	/	FALSE	1786890619	_uuid	2910E78BF-79C5-F1042-57D4-15F1B8B2786E19955infoc
+.bilibili.com	TRUE	/	FALSE	1789914621	buvid_fp	23b582587ea99dc2f6bae3d3230797eb
+.bilibili.com	TRUE	/	FALSE	1792857212	enable_web_push	DISABLE
+.bilibili.com	TRUE	/	FALSE	1808716711	buvid4	0D91A432-7172-6BF6-1362-EC4289D8910920161-025081622-E8q5d1PU/0co1lg1dTHNZg%3D%3D
+.bilibili.com	TRUE	/	FALSE	1789914681	rpdid	|(u|JlR|)Yuu0J'u~llJlRY)|
+.bilibili.com	TRUE	/	FALSE	1789700994	DedeUserID	2136263362
+.bilibili.com	TRUE	/	TRUE	1789700994	DedeUserID__ckMd5	a50a88165574f8bf
+.bilibili.com	TRUE	/	FALSE	1805692502	theme-tip-show	SHOWED
+.bilibili.com	TRUE	/	FALSE	1788073062	theme-avatar-tip-show	SHOWED
+.bilibili.com	TRUE	/	FALSE	1792306613	LIVE_BUVID	AUTO2617577466111315
+.bilibili.com	TRUE	/	FALSE	1796902707	PVID	1
+.bilibili.com	TRUE	/	FALSE	1798546084	CURRENT_QUALITY	80
+.bilibili.com	TRUE	/	FALSE	1801824160	theme-switch-show	SHOWED
+.bilibili.com	TRUE	/	FALSE	1801824169	theme_style	light
+.bilibili.com	TRUE	/	FALSE	1774408190	bili_ticket	eyJhbGciOiJIUzI1NiIsImtpZCI6InMwMyIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3NzQ0MDgxOTAsImlhdCI6MTc3NDE0ODkzMCwicGx0IjotMX0.zKZAKX3SNeiC2M5rArCAS0tBytCWetAI0FhJpbJKf0U
+.bilibili.com	TRUE	/	FALSE	1774408190	bili_ticket_expires	1774408130
+.bilibili.com	TRUE	/	TRUE	1789700994	SESSDATA	98c69482%2C1789700992%2Cfcd7e%2A32CjD-zPEQXzTlIaZ-hO-VYKyMr4fR5S62xkhBgDb_SvDlBv173IiHhBHXKrsHERTqVIkSVmZXMGtxWU1vMU9ibjR0c3M5ZWc3akw5Q243dTNEZ3dpUmdpNS1SeDJ3eGM2WXllcnZ2SXZsODhQbmtwOG9tYlVlWDdvZGtQeUtKazdrOF82UDlXdWp3IIEC
+.bilibili.com	TRUE	/	TRUE	1789700994	bili_jct	c74f7529c02b2be615928c28cc9a4f60
+.bilibili.com	TRUE	/	FALSE	1805692640	CURRENT_FNVAL	2000
+.bilibili.com	TRUE	/	FALSE	0	bsource	search_bing
+www.bilibili.com	FALSE	/	FALSE	0	bmg_af_switch	1
+www.bilibili.com	FALSE	/	FALSE	0	bmg_src_def_domain	i1.hdslb.com
+.bilibili.com	TRUE	/	FALSE	1776748503	bp_t_offset_2136263362	1182482244086792192
+.bilibili.com	TRUE	/	FALSE	0	sid	71qxo8ai
+.bilibili.com	TRUE	/	FALSE	1805692710	home_feed_column	5
+.bilibili.com	TRUE	/	FALSE	1805692711	browser_resolution	1488-828
+.bilibili.com	TRUE	/	FALSE	0	b_lsid	44780C66_19D13FB035B
