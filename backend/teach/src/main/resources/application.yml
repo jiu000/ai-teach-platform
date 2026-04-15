@@ -1,0 +1,32 @@
+# 主配置文件 - 公共配置
+spring:
+  profiles:
+    active: dev  # 默认使用开发环境，可通过启动参数修改：--spring.profiles.active=prod
+  jackson:
+    serialization:
+      write-dates-as-timestamps: false  # LocalDateTime 序列化为 ISO 字符串而非数组
+  servlet:
+    multipart:
+      enabled: true
+      max-file-size: 100MB
+      max-request-size: 100MB
+
+
+
+# MyBatis Plus 公共配置
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  type-aliases-package: com.teach.teach.entity
+  configuration:
+    map-underscore-to-camel-case: true
+    default-enum-type-handler: com.baomidou.mybatisplus.core.handlers.MybatisEnumTypeHandler
+  global-config:
+    db-config:
+      id-type: auto
+# 软删除由各实体类 @TableLogic 注解独立管理，此处不设置全局 logic-delete-field
+
+# JWT 配置
+jwt:
+  secret: ${JWT_SECRET:itchenCampusTrade202512052130nehctiabcderfghijklmnopqrstuvwxyzaiteachhs512ABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890!@#$%^&*()"}
+  expiration: ${JWT_EXPIRATION:86400000}  # 24小时
+  refresh-expiration: ${JWT_REFRESH_EXPIRATION:604800000}  # 7天（单位毫秒）
